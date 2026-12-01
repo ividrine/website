@@ -35,6 +35,48 @@ export default function About() {
           <div className="flex flex-col gap-4 mt-6">
             <Card>
               <CardHeader>
+                <CardTitle>ScolerTec Inc</CardTitle>
+                <CardAction>
+                  <Link href="http://www.scolertec.com/" target="_blank">
+                    View Site
+                  </Link>
+                </CardAction>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  Senior Full-stack Software Engineer (Sept 2026 - Present)
+                </CardDescription>
+                <span>
+                  <Link href="https://www.gdit.com/" target="_blank">
+                    General Dynamics Information Technology (GDIT)
+                  </Link>{" "}
+                  /{" "}
+                  <Link href="https://www.uscourts.gov/" target="_blank">
+                    Administrative Office of the U.S. Courts (AOUSC)
+                  </Link>{" "}
+                  / Case Management Modernization (CMM)
+                </span>
+              </CardContent>
+
+              <CardFooter>
+                <div className="flex flex-wrap gap-2">
+                  <Badge>Typescript</Badge>
+                  <Badge>Node</Badge>
+                  <Badge>NestJS</Badge>
+                  <Badge>PostgreSQL</Badge>
+                  <Badge>TypeORM</Badge>
+                  <Badge>OpenSearch</Badge>
+                  <Badge>React</Badge>
+                  <Badge>Docker</Badge>
+                  <Badge>Vitest</Badge>
+                  <Badge>OpenTelemetry</Badge>
+                  <Badge>AWS</Badge>
+                </div>
+              </CardFooter>
+            </Card>
+
+            <Card>
+              <CardHeader>
                 <CardTitle>Magnetic</CardTitle>
                 <CardAction>
                   <Link href="https://magneticmobile.com" target="_blank">
@@ -44,7 +86,7 @@ export default function About() {
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Android Developer (Jan 2025 - Present) <br />
+                  Android Developer (Jan 2025 - Feb 2026) <br />
                 </CardDescription>
                 <span>
                   <Link
@@ -67,7 +109,7 @@ export default function About() {
 
               <CardContent>
                 <CardDescription>
-                  Full-stack Web Developer (Dec 2020 - Jan 2025)
+                  Full-stack Software Engineer (Dec 2020 - Jan 2025)
                 </CardDescription>
                 <span>
                   <Link href="https://www.speedway.com/" target="_blank">
@@ -92,7 +134,7 @@ export default function About() {
               <CardHeader>
                 <CardTitle>Pirate MX Powersports</CardTitle>
                 <CardDescription>
-                  Full-Stack Software Developer (April 2018 - Aug 2020)
+                  Full-Stack Software Engineer (April 2018 - Aug 2020)
                 </CardDescription>
                 <CardAction>
                   <Link href="https://www.piratemx.com/" target="_blank">
